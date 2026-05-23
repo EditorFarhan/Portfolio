@@ -22,7 +22,7 @@ const About = () => {
             <article className='about__card'>
             <FaAward className='about__icon'/>
               <h5>Experience</h5>
-              <small>4+ Years Working</small>
+              <small>5+ Years Working</small>
             </article>
             <article className='about__card'>
             <FiUsers className='about__icon'/>
@@ -32,11 +32,11 @@ const About = () => {
             <article className='about__card'>
             <MdOutlineFolderSpecial className='about__icon'/>
               <h5>Delivered Videos</h5>
-              <small>100+</small>
+              <small>200+</small>
             </article>
           </div>
           <p>
-          Everyone's creating videos these days, but crafting one that truly captivates an audience requires time, effort, and consistency. That's where my expertise comes into play!
+          Great videos do more than look good — they tell a story, build engagement, and strengthen your brand. I provide professional video editing that brings content to life with clarity and creativity
           </p>
 
           <a href='#contact' className='btn btn-primary'>Let's Talk</a>

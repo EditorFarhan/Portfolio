@@ -7,13 +7,18 @@ const Header = () => {
   return (
     <header>
       <div className="container header__container">
-        <h5>Hello I'm</h5>
-        <h1>Farhan Anwar</h1>
-        <h3 className='text-light'> Video Editor</h3>
-        <CTA/>
+
+        {/* Typing Effect */}
+        <h1 className="typing-text">
+          Hello I'm <span>Farhan Anwar</span>
+        </h1>
+
+        <h3 className='text-light'>Video Editor</h3>
+
+        <CTA />
 
         <div className='me'>
-          <img  src={image} alt='me'/>
+          <img src={image} alt='me' />
         </div>
 
       </div>
