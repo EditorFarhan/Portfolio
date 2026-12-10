@@ -1,112 +1,155 @@
 .about__container {
     display: grid;
-    grid-template-columns: 35% 50%;
-    gap: 15%;
+    grid-template-columns: 35% 52%;
+    gap: 13%;
+    align-items: center;
 }
 
+/* Tilted Portrait Image - Single clean card */
 .about__me {
     width: 100%;
-    
-    aspect-ratio: 1/1;
-    border-radius: 2rem;
-    background: linear-gradient(
-        45deg,
-        transparent,
-        var(--color-primary),
-        transparent,
-    );
-    display: grid;
-    place-items: center;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .about__me-image {
+    width: 100%;
+    height: 100%;
     border-radius: 2rem;
     overflow: hidden;
     transform: rotate(10deg);
-    transition: var(--transition);
+    transition: transform 500ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 500ms ease, border-color 500ms ease;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    background: #1f1f38;
+    cursor: pointer;
 }
 
+/* Hover: smoothly rotates back to straight */
+.about__me:hover .about__me-image,
 .about__me-image:hover {
-    transform: rotate(0);
+    transform: rotate(0deg) scale(1.02);
+    border-color: rgba(77, 181, 255, 0.45);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.55),
+        0 0 35px rgba(77, 181, 255, 0.25);
 }
 
+.about__me-picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.about__me-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.about__me:hover .about__me-image img,
+.about__me-image:hover img {
+    transform: scale(1.04);
+}
+
+/* Cards & Content */
 .about__cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
+    gap: 1.5rem;
 }
 
 .about__card {
-    background: var(--color-bg-variant);
-    border: 1px solid transparent;
+    background: var(--color-bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 1rem;
-    padding: 2rem;
+    padding: 1.8rem 1rem;
     text-align: center;
     transition: var(--transition);
 }
 
 .about__card:hover {
-    background: transparent;
+    background: rgba(44, 44, 108, 0.6);
     border-color: var(--color-primary-variant);
-    cursor: pointer;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
 .about__icon {
     color: var(--color-primary);
-    font-size: 1.4rem;
-    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
 }
 
 .about__card h5 {
-    font-size: 1rem;
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
 }
 
 .about__card small {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     color: var(--color-light);
 }
 
 .about__content p {
-    margin: 2rem 0 2.6rem;
+    margin: 1.8rem 0 2.2rem;
     color: var(--color-light);
+    font-size: 0.95rem;
+    line-height: 1.8;
 }
 
-@media screen and (max-width:1024px) {
-.about__container {
-    grid-template-columns: 1fr;
-    gap: 0;
-}
-.about__me {
-    width: 50%;
-    margin: 2rem auto 4rem;
-}
-.about__me-image {
-    height: 100%;
-}
-.about__content p {
-    margin: 1rem 0 1.5rem;
-}
-}
+/* ================== RESPONSIVENESS ==================== */
 
-@media screen and (max-width:600px) {
+@media screen and (max-width: 1024px) {
+    .about__container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
 
     .about__me {
-        width: 65%;
-        margin: 0 auto 3rem;
-    }
-    .about__me-image {
-        height: 90%;
-    }
-
-    .about__cards {
-        grid-template-columns: 1fr 1fr;
-        gap: 1rem;
+        width: 60%;
+        max-width: 290px;
+        margin: 1.5rem auto 2.5rem;
     }
 
     .about__content {
         text-align: center;
     }
+
     .about__content p {
-        margin: 1.5rem 0;
+        margin: 1.5rem auto 2rem;
+        max-width: 38rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about__me {
+        width: 70%;
+        max-width: 250px;
+        margin: 1rem auto 2rem;
+    }
+
+    .about__me-image {
+        transform: rotate(6deg); /* slightly gentler tilt on mobile */
+    }
+
+    .about__cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .about__card {
+        padding: 1.2rem;
+    }
+
+    .about__content p {
+        font-size: 0.9rem;
+        margin: 1.2rem 0 1.8rem;
     }
 }

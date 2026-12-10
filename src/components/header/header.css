@@ -1,109 +1,345 @@
 header {
-    height: 100vh;
-    padding-top: 7rem;
-    overflow: hidden;
+    min-height: 100vh;
+    padding-top: 5rem;
+    padding-bottom: 4rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .header__container {
     text-align: center;
-    height: 100%;
-    position: relative;
-}
-
-.cta {
-    margin-top: 2.5rem;
-    display: flex;
-    gap: 1.2rem;
-    justify-content: center;
-}
-
-.header__socials {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.8rem;
-    position: absolute;
-    left: 0;
-    bottom: 3rem;
+    position: relative;
+    z-index: 2;
 }
 
-.header__socials::after {
-    content: "";
-    width: 1px;
-    height: 2rem;
-    background: var(--color-primary);
+/* Intro Badge */
+.header__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(77, 181, 255, 0.1);
+    border: 1px solid rgba(77, 181, 255, 0.25);
+    padding: 0.4rem 1.1rem;
+    border-radius: 2rem;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 1.2rem;
+    backdrop-filter: blur(8px);
 }
 
-.me {
-    background: linear-gradient(var(--color-primary), transparent);
-    width: 26rem;
-    height: 40rem;
+.badge-icon {
+    font-size: 0.8rem;
+}
+
+/* Title & Subtitle */
+.header__title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+}
+
+.highlight-text {
+    background: linear-gradient(135deg, #ffffff 30%, var(--color-primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header__subtitle {
+    max-width: 38rem;
+    color: var(--color-light);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0 auto 1.8rem;
+}
+
+/* CTA Buttons */
+.cta {
+    display: flex;
+    gap: 1.2rem;
+    justify-content: center;
+    margin-bottom: 3.5rem;
+    flex-wrap: wrap;
+}
+
+/* Hero Image Container */
+.header__image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ambient Glow */
+.header__glow-backdrop {
     position: absolute;
-    left: calc(50% - 10rem);
-    margin-top: 4rem;
-    border-radius: 12rem 12rem 0 0;
+    width: 115%;
+    height: 115%;
+    top: -7.5%;
+    left: -7.5%;
+    background: radial-gradient(
+        circle,
+        rgba(180, 0, 30, 0.35) 0%,
+        rgba(77, 181, 255, 0.12) 45%,
+        rgba(44, 44, 108, 0.25) 60%,
+        transparent 75%
+    );
+    filter: blur(38px);
+    z-index: 1;
+    pointer-events: none;
+    border-radius: 50%;
+}
+
+/* Clean Rounded Portrait Card with Animated Moving Dark Red Outline */
+.header__portrait-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 4 / 5;
+    border-radius: 1.75rem;
     overflow: hidden;
-    padding: 0rem ;
+    padding: 3px; /* Outline border width */
+    background: rgba(31, 31, 56, 0.8);
+    box-shadow: 
+        0 20px 45px rgba(0, 0, 0, 0.5),
+        0 0 30px rgba(180, 0, 30, 0.35);
+    transition: var(--transition);
+    display: flex;
 }
 
-.scroll__down{
+/* Continuous Moving Dark Red Outline Animation */
+.header__portrait-card::before {
+    content: '';
     position: absolute;
-    right: -2.3rem;
-    bottom: 5rem;
-    transform: rotate(90deg);
-    font-weight: 300;
-    font-size: 0.9rem;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+        transparent,
+        transparent 45%,
+        #450009 65%,
+        #8b0000 78%,
+        #c70024 88%,
+        #ff2a50 94%,
+        #8b0000 98%,
+        transparent 100%
+    );
+    animation: rotateBorder 18s linear infinite;
+    z-index: 1;
 }
 
-@media screen and (max-width:1024px) {
+@keyframes rotateBorder {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.header__portrait-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+        0 25px 55px rgba(0, 0, 0, 0.6),
+        0 0 45px rgba(220, 0, 45, 0.55);
+}
+
+/* Inner Portrait Container that masks the moving beam to a clean border */
+.header__portrait-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    border-radius: calc(1.75rem - 3px);
+    overflow: hidden;
+    background: #1f1f38;
+}
+
+.header__portrait-picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.header__portrait-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    transition: transform 0.6s ease;
+}
+
+.header__portrait-card:hover .header__portrait-inner img {
+    transform: scale(1.03);
+}
+
+.header__image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 65%, rgba(31, 31, 56, 0.6) 100%);
+    pointer-events: none;
+}
+
+/* Floating Glass Badges */
+.floating-badge {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: rgba(31, 31, 56, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 0.65rem 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    animation: float 4s ease-in-out infinite;
+}
+
+.badge-left {
+    left: -2.5rem;
+    bottom: 2rem;
+    animation-delay: 0s;
+}
+
+.badge-right {
+    right: -2.5rem;
+    top: 2rem;
+    animation-delay: 2s;
+}
+
+.badge-icon-box {
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 0.6rem;
+    background: rgba(77, 181, 255, 0.15);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+
+.badge-icon-box.accent {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.badge-text {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.badge-text strong {
+    font-size: 0.85rem;
+    color: var(--color-white);
+    line-height: 1.2;
+}
+
+.badge-text small {
+    font-size: 0.72rem;
+    color: var(--color-light);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* ================== RESPONSIVENESS ==================== */
+
+@media screen and (max-width: 1024px) {
     header {
-        height: 68vh;
+        padding-top: 4.5rem;
+        min-height: auto;
+    }
+
+    .header__title {
+        font-size: 2.4rem;
+    }
+
+    .badge-left {
+        left: -1rem;
+    }
+
+    .badge-right {
+        right: -1rem;
     }
 }
 
-@media screen and (max-width:600px) {
-
+@media screen and (max-width: 600px) {
     header {
-        height: 100vh;
+        padding-top: 3.5rem;
+        padding-bottom: 2rem;
+        min-height: auto;
     }
 
-    .header__socials,.scroll__down{
-        display: none;
+    .header__title {
+        font-size: 1.9rem;
     }
-}
-.typing-text {
-  display: inline-block;
-  overflow: hidden;
-  white-space: nowrap;
-  border-right: 2px solid #fff;
-  font-size: 2rem;
-  animation: 
-    typing 8s steps(22, end) infinite,
-    blink .7s step-end infinite;
-}
 
-/* Optional */
-.typing-text span {
-  color: #fff;
-  font-weight: bold;
-}
+    .header__subtitle {
+        font-size: 0.95rem;
+        padding: 0 0.5rem;
+        margin-bottom: 1.5rem;
+    }
 
-@keyframes typing {
-  0% {
-    width: 0;
-  }
+    .header__badge {
+        font-size: 0.75rem;
+        padding: 0.35rem 0.85rem;
+    }
 
-  50% {
-    width: 22ch; /* match character count */
-  }
+    .cta {
+        margin-bottom: 2.5rem;
+        gap: 0.8rem;
+    }
 
-  100% {
-    width: 0;
-  }
-}
+    .header__portrait-card {
+        max-width: 260px;
+    }
 
-@keyframes blink {
-  50% {
-    border-color: transparent;
-  }
+    .floating-badge {
+        padding: 0.5rem 0.8rem;
+        gap: 0.6rem;
+    }
+
+    .badge-left {
+        left: -0.5rem;
+        bottom: 0.5rem;
+    }
+
+    .badge-right {
+        right: -0.5rem;
+        top: 0.5rem;
+    }
+
+    .badge-icon-box {
+        width: 1.9rem;
+        height: 1.9rem;
+        font-size: 0.8rem;
+    }
+
+    .badge-text strong {
+        font-size: 0.75rem;
+    }
+
+    .badge-text small {
+        font-size: 0.65rem;
+    }
 }

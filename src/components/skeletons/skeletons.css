@@ -1,0 +1,256 @@
+/* Base Skeleton Shimmer Animation */
+.skeleton-box {
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.04) 25%,
+        rgba(255, 255, 255, 0.12) 50%,
+        rgba(255, 255, 255, 0.04) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.5s infinite ease-in-out;
+    border-radius: 0.5rem;
+}
+
+@keyframes skeleton-shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Common Section Header Skeleton */
+.skeleton-section-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.skeleton-title-sm {
+    width: 6rem;
+    height: 0.9rem;
+    margin-bottom: 0.8rem;
+    border-radius: 0.4rem;
+}
+
+.skeleton-title-lg {
+    width: 14rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+}
+
+/* ================= ABOUT SKELETON ================= */
+.about-skeleton-container {
+    display: grid;
+    grid-template-columns: 35% 52%;
+    gap: 13%;
+    align-items: center;
+}
+
+.about-skeleton-image {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 1 / 1;
+    border-radius: 2rem;
+    margin: 0 auto;
+}
+
+.about-skeleton-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-skeleton-card {
+    height: 7.5rem;
+    border-radius: 1rem;
+}
+
+.about-skeleton-text {
+    width: 100%;
+    height: 1rem;
+    margin-bottom: 0.8rem;
+    border-radius: 0.4rem;
+}
+
+.about-skeleton-btn {
+    width: 9rem;
+    height: 2.8rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+}
+
+/* ================= EXPERIENCE SKELETON ================= */
+.experience-skeleton-container {
+    display: flex;
+    justify-content: center;
+}
+
+.experience-skeleton-card {
+    width: 100%;
+    max-width: 800px;
+    padding: 3rem 4rem;
+    border-radius: 1.75rem;
+    background: var(--color-bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.experience-skeleton-header {
+    width: 16rem;
+    height: 1.6rem;
+    margin: 0 auto 2.5rem;
+    border-radius: 0.4rem;
+}
+
+.experience-skeleton-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.experience-skeleton-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.experience-skeleton-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.experience-skeleton-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+/* ================= PROJECTS SKELETON ================= */
+.projects-skeleton-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+}
+
+.projects-skeleton-tab {
+    width: 8rem;
+    height: 2.4rem;
+    border-radius: 2rem;
+}
+
+.projects-skeleton-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.projects-skeleton-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    background: var(--color-bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.projects-skeleton-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.projects-skeleton-media.short-media {
+    aspect-ratio: 9 / 16;
+    max-height: 480px;
+}
+
+.projects-skeleton-footer {
+    padding: 1rem 1.2rem;
+}
+
+.projects-skeleton-tag {
+    width: 6rem;
+    height: 1.4rem;
+    border-radius: 1rem;
+}
+
+/* ================= CONTACT SKELETON ================= */
+.contact-skeleton-container {
+    width: 65%;
+    display: grid;
+    grid-template-columns: 35% 55%;
+    gap: 10%;
+}
+
+.contact-skeleton-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-skeleton-option {
+    height: 8rem;
+    border-radius: 1.2rem;
+}
+
+.contact-skeleton-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-skeleton-input {
+    width: 100%;
+    height: 3rem;
+    border-radius: 0.6rem;
+}
+
+.contact-skeleton-textarea {
+    width: 100%;
+    height: 8rem;
+    border-radius: 0.6rem;
+}
+
+.contact-skeleton-btn {
+    width: 10rem;
+    height: 2.8rem;
+    border-radius: 0.5rem;
+}
+
+/* ================= RESPONSIVENESS ================= */
+@media screen and (max-width: 1024px) {
+    .about-skeleton-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    .about-skeleton-image {
+        width: 60%;
+        max-width: 300px;
+    }
+    .contact-skeleton-container {
+        width: var(--container-width-md);
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about-skeleton-cards {
+        grid-template-columns: 1fr;
+    }
+    .experience-skeleton-card {
+        padding: 2rem 1.2rem;
+    }
+    .experience-skeleton-grid {
+        grid-template-columns: 1fr;
+    }
+    .projects-skeleton-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-skeleton-container {
+        width: var(--container-width-sm);
+    }
+}

@@ -11,6 +11,9 @@
 # production
 /build
 
+# assets backups
+src/Assets/original
+
 # misc
 .DS_Store
 .env.local
