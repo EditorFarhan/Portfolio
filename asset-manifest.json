@@ -1,18 +1,42 @@
 {
   "files": {
-    "main.css": "/Portfolio/static/css/main.3398f7e3.css",
-    "main.js": "/Portfolio/static/js/main.218af00c.js",
+    "main.css": "/Portfolio/static/css/main.ea9278f8.css",
+    "main.js": "/Portfolio/static/js/main.e1c4210c.js",
+    "static/css/604.9462f026.chunk.css": "/Portfolio/static/css/604.9462f026.chunk.css",
+    "static/js/604.a984bfdd.chunk.js": "/Portfolio/static/js/604.a984bfdd.chunk.js",
+    "static/css/564.f11d6e01.chunk.css": "/Portfolio/static/css/564.f11d6e01.chunk.css",
+    "static/js/564.d0c0918f.chunk.js": "/Portfolio/static/js/564.d0c0918f.chunk.js",
+    "static/css/503.34a5b97d.chunk.css": "/Portfolio/static/css/503.34a5b97d.chunk.css",
+    "static/js/503.7441f399.chunk.js": "/Portfolio/static/js/503.7441f399.chunk.js",
+    "static/css/450.6025901f.chunk.css": "/Portfolio/static/css/450.6025901f.chunk.css",
+    "static/js/450.bb6f3eec.chunk.js": "/Portfolio/static/js/450.bb6f3eec.chunk.js",
     "reactPlayerPreview.js": "/Portfolio/static/js/reactPlayerPreview.ba0a1e4b.chunk.js",
-    "static/media/DSC_0054.jpg": "/Portfolio/static/media/DSC_0054.1278b22e4ca3466771e7.jpg",
-    "static/media/DSC_0325.jpg": "/Portfolio/static/media/DSC_0325.253f6dbe7145e284a151.jpg",
+    "static/js/850.15509be2.chunk.js": "/Portfolio/static/js/850.15509be2.chunk.js",
+    "static/js/200.dc284792.chunk.js": "/Portfolio/static/js/200.dc284792.chunk.js",
+    "static/media/DSC_0054.jpg": "/Portfolio/static/media/DSC_0054.16e0cde1e88cb6936b03.jpg",
+    "static/media/DSC_0325.jpg": "/Portfolio/static/media/DSC_0325.2e0c027330b1d29a7d0c.jpg",
+    "static/media/DSC_0054.avif": "/Portfolio/static/media/DSC_0054.952133b4f6f03241e444.avif",
+    "static/media/DSC_0325.avif": "/Portfolio/static/media/DSC_0325.f55a186a9d56e741a00d.avif",
+    "static/media/DSC_0054.webp": "/Portfolio/static/media/DSC_0054.283169990f64b79e359b.webp",
+    "static/media/DSC_0325.webp": "/Portfolio/static/media/DSC_0325.20c730e2478b05ef4cbd.webp",
     "static/media/resume_farhan.PDF": "/Portfolio/static/media/resume_farhan.7e2bd26a97183e2ff530.PDF",
     "index.html": "/Portfolio/index.html",
-    "main.3398f7e3.css.map": "/Portfolio/static/css/main.3398f7e3.css.map",
-    "main.218af00c.js.map": "/Portfolio/static/js/main.218af00c.js.map",
-    "reactPlayerPreview.ba0a1e4b.chunk.js.map": "/Portfolio/static/js/reactPlayerPreview.ba0a1e4b.chunk.js.map"
+    "main.ea9278f8.css.map": "/Portfolio/static/css/main.ea9278f8.css.map",
+    "main.e1c4210c.js.map": "/Portfolio/static/js/main.e1c4210c.js.map",
+    "604.9462f026.chunk.css.map": "/Portfolio/static/css/604.9462f026.chunk.css.map",
+    "604.a984bfdd.chunk.js.map": "/Portfolio/static/js/604.a984bfdd.chunk.js.map",
+    "564.f11d6e01.chunk.css.map": "/Portfolio/static/css/564.f11d6e01.chunk.css.map",
+    "564.d0c0918f.chunk.js.map": "/Portfolio/static/js/564.d0c0918f.chunk.js.map",
+    "503.34a5b97d.chunk.css.map": "/Portfolio/static/css/503.34a5b97d.chunk.css.map",
+    "503.7441f399.chunk.js.map": "/Portfolio/static/js/503.7441f399.chunk.js.map",
+    "450.6025901f.chunk.css.map": "/Portfolio/static/css/450.6025901f.chunk.css.map",
+    "450.bb6f3eec.chunk.js.map": "/Portfolio/static/js/450.bb6f3eec.chunk.js.map",
+    "reactPlayerPreview.ba0a1e4b.chunk.js.map": "/Portfolio/static/js/reactPlayerPreview.ba0a1e4b.chunk.js.map",
+    "850.15509be2.chunk.js.map": "/Portfolio/static/js/850.15509be2.chunk.js.map",
+    "200.dc284792.chunk.js.map": "/Portfolio/static/js/200.dc284792.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.3398f7e3.css",
-    "static/js/main.218af00c.js"
+    "static/css/main.ea9278f8.css",
+    "static/js/main.e1c4210c.js"
   ]
 }
